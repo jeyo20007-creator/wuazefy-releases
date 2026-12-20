@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="assets/wuazefylogo.png" alt="WUAZE-FY by Jeo logo" width="220"/>
+<img src="assets/banner.webp" alt="WUAZE-FY by Jeo. Your music. Your vibe. Your WUAZE." width="100%"/>
 
-# WUAZE-FY BY JEO
-
-### YOUR MUSIC. YOUR VIBE. YOUR WUAZE.
+<img src="assets/equalizer.svg" alt="" width="520"/>
 
 A personal Android music experience designed for music lovers who want more control over their music, library, playlists, downloads, and listening experience.
 
@@ -17,25 +15,18 @@ A personal Android music experience designed for music lovers who want more cont
 
 <br/>
 
-## [DOWNLOAD LATEST VERSION](https://github.com/jeyo20007-creator/wuazefy-releases/releases/latest)
-
-[VIEW ALL RELEASES](https://github.com/jeyo20007-creator/wuazefy-releases/releases)
+<a href="https://github.com/jeyo20007-creator/wuazefy-releases/releases/latest"><img src="assets/btn-download.png" alt="Download latest version" width="400"/></a>
+<a href="https://github.com/jeyo20007-creator/wuazefy-releases/releases"><img src="assets/btn-releases.png" alt="View all releases" width="400"/></a>
 
 <br/>
 
-<table>
-  <tr>
-    <td align="center"><img src="assets/screenshots/home.jpg" alt="WUAZE-FY home screen with mood shortcuts, top picks and recents" width="160"/></td>
-    <td align="center"><img src="assets/screenshots/player.jpg" alt="WUAZE-FY Now Playing screen" width="160"/></td>
-    <td align="center"><img src="assets/screenshots/lyrics.jpg" alt="WUAZE-FY synced lyrics view" width="160"/></td>
-    <td align="center"><img src="assets/screenshots/library.jpg" alt="WUAZE-FY library with downloads, local music and playlists" width="160"/></td>
-    <td align="center"><img src="assets/screenshots/search.jpg" alt="WUAZE-FY search screen" width="160"/></td>
-  </tr>
-</table>
+<img src="assets/app-demo.gif" alt="Animated tour of WUAZE-FY: Home, Now Playing, Synced Lyrics, Library and Search" width="300"/>
 
 </div>
 
----
+<br/>
+
+<div align="center"><img src="assets/equalizer.svg" alt="" width="800"/></div>
 
 ## WHY CHOOSE WUAZE-FY?
 
@@ -49,7 +40,7 @@ A personal Android music experience designed for music lovers who want more cont
 
 </div>
 
----
+<div align="center"><img src="assets/equalizer.svg" alt="" width="800"/></div>
 
 ## ABOUT WUAZE-FY
 
@@ -61,9 +52,17 @@ This repository serves as the **official distribution page for WUAZE-FY Android 
 
 > WUAZE-FY does not own, operate, or officially represent Spotify, YouTube Music, or any other third-party service.
 
----
+<div align="center"><img src="assets/equalizer.svg" alt="" width="800"/></div>
 
 ## FEATURES
+
+<div align="center">
+
+<img src="assets/feature-highlights.webp" alt="Feature highlights: Spotify and YouTube Music integrations, downloads and offline listening, synced lyrics, playlist import, dark, light and system themes, and a liquid-glass interface" width="860"/>
+
+</div>
+
+<br/>
 
 ### Music Experience
 
@@ -116,7 +115,7 @@ This repository serves as the **official distribution page for WUAZE-FY Android 
 
 <sub>Lyrics, downloads, imports and third-party integrations depend on source availability and may not work for every track.</sub>
 
----
+<div align="center"><img src="assets/equalizer.svg" alt="" width="800"/></div>
 
 ## SCREENSHOTS
 
@@ -132,7 +131,7 @@ This repository serves as the **official distribution page for WUAZE-FY Android 
 
 </div>
 
----
+<div align="center"><img src="assets/equalizer.svg" alt="" width="800"/></div>
 
 ## THE CREATOR BEHIND WUAZE-FY
 
@@ -150,7 +149,7 @@ This repository serves as the **official distribution page for WUAZE-FY Android 
 | **Role** | Creator &amp; Independent Developer |
 | **GitHub** | [@jeyo20007-creator](https://github.com/jeyo20007-creator) |
 
----
+<div align="center"><img src="assets/equalizer.svg" alt="" width="800"/></div>
 
 ## DOWNLOAD WUAZE-FY
 
@@ -158,34 +157,29 @@ Get the latest available WUAZE-FY Android release from the official GitHub repos
 
 <div align="center">
 
-### [DOWNLOAD LATEST VERSION](https://github.com/jeyo20007-creator/wuazefy-releases/releases/latest)
-
-[VIEW ALL RELEASES](https://github.com/jeyo20007-creator/wuazefy-releases/releases)
+<a href="https://github.com/jeyo20007-creator/wuazefy-releases/releases/latest"><img src="assets/btn-download.png" alt="Download latest version" width="400"/></a>
+<a href="https://github.com/jeyo20007-creator/wuazefy-releases/releases"><img src="assets/btn-releases.png" alt="View all releases" width="400"/></a>
 
 </div>
 
-1. Open the latest release.
-2. Read the version information and release notes.
-3. Download the APK asset.
-4. Install it on your compatible Android device.
-
-**Existing users:** install a compatible update over your current installation. Do not uninstall first if you want to preserve your local app data.
-
----
-
 ## HOW TO INSTALL
 
+<div align="center">
+
+<img src="assets/install-steps.webp" alt="Install in four steps: open the latest release, read the release notes, download the APK asset, install on your Android device" width="860"/>
+
+</div>
+
 1. Open the [official releases page](https://github.com/jeyo20007-creator/wuazefy-releases/releases).
-2. Select the latest stable release.
-3. Download the APK.
+2. Select the latest stable release and read its release notes.
+3. Download the APK asset.
 4. Open the downloaded APK.
 5. Allow installation from the relevant source if Android asks for permission.
-6. Complete the installation.
-7. Launch WUAZE-FY.
+6. Complete the installation and launch WUAZE-FY.
 
-> **Updating?** Install a compatible update over your current installation. Do not uninstall the previous version if you need to preserve your app data.
+> **Existing users:** install a compatible update over your current installation. Do not uninstall the previous version if you need to preserve your app data.
 
----
+<div align="center"><img src="assets/equalizer.svg" alt="" width="800"/></div>
 
 ## VERSION HISTORY
 
@@ -201,7 +195,7 @@ The [Releases page](https://github.com/jeyo20007-creator/wuazefy-releases/releas
 
 [See all versions](https://github.com/jeyo20007-creator/wuazefy-releases/releases)
 
----
+<div align="center"><img src="assets/equalizer.svg" alt="" width="800"/></div>
 
 ## THIRD-PARTY SERVICES AND DISCLAIMER
 
@@ -211,7 +205,7 @@ The [Releases page](https://github.com/jeyo20007-creator/wuazefy-releases/releas
 - Users are responsible for following the terms and policies of the platforms they use.
 - This repository is the official distribution location for this project. Download APK files only from here.
 
----
+<br/>
 
 <div align="center">
 
@@ -222,6 +216,8 @@ The [Releases page](https://github.com/jeyo20007-creator/wuazefy-releases/releas
 **BUILT WITH PASSION BY JEO REYES.**
 
 [GitHub: @jeyo20007-creator](https://github.com/jeyo20007-creator) &nbsp;·&nbsp; [Latest Release](https://github.com/jeyo20007-creator/wuazefy-releases/releases/latest) &nbsp;·&nbsp; [All Releases](https://github.com/jeyo20007-creator/wuazefy-releases/releases)
+
+<img src="assets/equalizer.svg" alt="" width="520"/>
 
 <sub>WUAZE-FY by Jeo · Your music. Your vibe. Your WUAZE.</sub>
 
