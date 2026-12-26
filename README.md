@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.webp" alt="Spotibai by WUAZE. Your music. Your vibe. Your WUAZE." width="100%"/>
+<img src="assets/banner.webp" alt="Spotibai. Android music app. Your music. Your vibe." width="100%"/>
 
 <img src="assets/equalizer.svg" alt="" width="520"/>
 
@@ -20,9 +20,7 @@ A personal Android music experience designed for music lovers who want more cont
 
 <br/>
 
-<img src="assets/app-demo.gif" alt="Animated tour of Spotibai: Home, Search, Radio, Artist pages, Downloads and Synced Lyrics" width="300"/>
-
-<br/>
+<img src="assets/showcase.webp" alt="Spotibai on Android: artist page, radio and mixes, home, downloads and synced lyrics" width="100%"/>
 
 <sub>[About](#about-spotibai) &nbsp;·&nbsp; [Features](#features) &nbsp;·&nbsp; [Screenshots](#screenshots) &nbsp;·&nbsp; [Creator](#the-creator-behind-spotibai) &nbsp;·&nbsp; [Download](#download-spotibai) &nbsp;·&nbsp; [Install](#how-to-install) &nbsp;·&nbsp; [Versions](#version-history)</sub>
 
@@ -34,7 +32,7 @@ A personal Android music experience designed for music lovers who want more cont
 
 ## ABOUT SPOTIBAI
 
-**Spotibai** by **WUAZE** is an independently developed Android music application focused on bringing music playback, music discovery, personal libraries, playlists, and additional listening tools into one application.
+**Spotibai** is an independently developed Android music application focused on bringing music playback, music discovery, personal libraries, playlists, and additional listening tools into one application.
 
 The project focuses on providing a clean interface, convenient music management, customizable appearance, and a continuously improving listening experience.
 
@@ -42,15 +40,13 @@ This repository serves as the **official distribution page for Spotibai Android 
 
 > Spotibai does not own, operate, or officially represent Spotify, YouTube Music, or any other third-party service.
 
-<!--
-  PROMOTIONAL POSTER (optional): add a poster using the new Spotibai name, then remove these comment
-  markers to show it. Example:
-
-  ## WHY CHOOSE SPOTIBAI?
-  <div align="center">
-  <img src="assets/spotibai-poster.webp" alt="Spotibai promotional comparison poster" width="860"/>
-  </div>
--->
+| | |
+|---|---|
+| **Platform** | Android |
+| **Format** | APK, installed manually |
+| **Distribution** | Official GitHub Releases on this page |
+| **Latest version** | [See the latest release](https://github.com/jeyo20007-creator/wuazefy-releases/releases/latest) |
+| **Developer** | Jeo Reyes |
 
 <div align="center"><img src="assets/equalizer.svg" alt="" width="800"/></div>
 
@@ -123,6 +119,10 @@ This repository serves as the **official distribution page for Spotibai Android 
 
 <div align="center">
 
+<img src="assets/app-demo.gif" alt="Animated tour of Spotibai: Home, Search, Radio, Artist pages, Downloads and Synced Lyrics" width="300"/>
+
+<br/>
+
 | Home | Search | Radio |
 |:-:|:-:|:-:|
 | <img src="assets/screenshots/home.jpg" alt="Home screen with mood shortcuts, top picks and recents" width="220"/> | <img src="assets/screenshots/search.jpg" alt="Search screen with live suggestions" width="220"/> | <img src="assets/screenshots/radio.jpg" alt="Radio screen with personal mixes and mood playlists" width="220"/> |
@@ -139,17 +139,16 @@ This repository serves as the **official distribution page for Spotibai Android 
 
 <div align="center">
 
-<img src="assets/jeo-reyes-creator.png" alt="Jeo Reyes, creator and independent developer of Spotibai by WUAZE" width="760"/>
+<img src="assets/jeo-reyes-creator.png" alt="Jeo Reyes, creator and independent developer of Spotibai" width="760"/>
 
 </div>
 
-> Built with passion, curiosity, and continuous improvement. Spotibai is an independent project created by Jeo Reyes under the WUAZE brand, with the goal of building a better personal music experience.
+> Built with passion, curiosity, and continuous improvement. Spotibai is an independent project created by Jeo Reyes, with the goal of building a better personal music experience.
 
 | | |
 |---|---|
 | **Name** | Jeo Reyes |
 | **Role** | Creator &amp; Independent Developer |
-| **Brand** | WUAZE |
 | **GitHub** | [@jeyo20007-creator](https://github.com/jeyo20007-creator) |
 
 <div align="center"><img src="assets/equalizer.svg" alt="" width="800"/></div>
@@ -196,15 +195,13 @@ The [Releases page](https://github.com/jeyo20007-creator/wuazefy-releases/releas
 | 1.95 | 20 Dec 2026 | [View release](https://github.com/jeyo20007-creator/wuazefy-releases/releases/tag/v154) |
 | 1.94 | 20 Dec 2026 | [View release](https://github.com/jeyo20007-creator/wuazefy-releases/releases/tag/v153) |
 
-<sub>Earlier releases were published under the name WUAZE-FY by Jeo. They are still available on the Releases page.</sub>
-
 [See all versions](https://github.com/jeyo20007-creator/wuazefy-releases/releases)
 
 <div align="center"><img src="assets/equalizer.svg" alt="" width="800"/></div>
 
 ## THIRD-PARTY SERVICES AND DISCLAIMER
 
-- Spotibai is an independently maintained application by WUAZE.
+- Spotibai is an independently maintained application.
 - Spotibai is not Spotify and is not affiliated with, endorsed by, or sponsored by Spotify, YouTube, YouTube Music, Google or any other third-party platform. Those platforms remain the property of their respective owners.
 - Third-party service functionality depends on availability and compatibility, and may change at any time.
 - Users are responsible for following the terms and policies of the platforms they use.
@@ -214,8 +211,6 @@ The [Releases page](https://github.com/jeyo20007-creator/wuazefy-releases/releas
 
 <div align="center">
 
-<img src="assets/spotibai-icon.png" alt="Spotibai logo" width="96"/>
-
 ## KEEP THE MUSIC PLAYING.
 
 **BUILT WITH PASSION BY JEO REYES.**
@@ -224,6 +219,10 @@ The [Releases page](https://github.com/jeyo20007-creator/wuazefy-releases/releas
 
 <img src="assets/equalizer.svg" alt="" width="520"/>
 
-<sub>Spotibai by WUAZE · Your music. Your vibe. Your WUAZE.</sub>
+<br/>
+
+<img src="assets/spotibai-icon.png" alt="Spotibai logo" width="84"/> &nbsp;&nbsp;&nbsp;&nbsp; <img src="assets/brand-icon.png" alt="Brand logo" width="84"/>
+
+**WUAZE**
 
 </div>
